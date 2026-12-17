@@ -11,7 +11,9 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  
+
+  background(140,200,200);
+
   // The ground
   rect(0, 300, 400, 100);  
 
@@ -19,9 +21,18 @@ void draw(){
   ellipse(80, 64, 100, 100);  
 
   // The snowman
+  fill(255, 177, 253);
   ellipse(200, 300, 150, 150);
+
+  
   ellipse(200, 200, 100, 100);
+ fill(255, 113, 251);
   ellipse(200, 120, 75, 75);
+
+  stroke(250,0,242)
+  
+  
+  
   
 
 }
